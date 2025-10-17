@@ -1,11 +1,11 @@
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import HomePage from "./pages/HomePage";
-// import AuthPage from "./pages/AuthPage";
+import AuthPage from "./pages/AuthPage";
 
 import { Routes, Route } from "react-router-dom";
 import { useSelector } from "react-redux";
-// import ProtectedRoute from "./components/ProtectedRoute";
+import ProtectedRoute from "./components/ProtectedRoute";
 
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
