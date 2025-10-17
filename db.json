@@ -24,4 +24,31 @@
       "password": "123",
       "role": "user"
     }
-  ]}
+  ],
+"startups": [
+    {
+      "id": "1",
+      "nom": "PayFast",
+      "description": "Solution rapide pour paiements en ligne",
+      "secteur": "Paiement",
+      "localisation": "Casablanca, Maroc",
+      "image": "/payfast.png"
+    },
+    {
+      "id": "2",
+      "nom": "GreenEnergy",
+      "description": "Innovation dans les énergies renouvelables",
+      "secteur": "Énergie",
+      "localisation": "Rabat, Maroc",
+      "image": "/greenenergy.png"
+    },
+    {
+      "id": "3",
+      "nom": "Foodly",
+      "description": "Livraison rapide et éco-responsable",
+      "secteur": "E-commerce",
+      "localisation": "Marrakech, Maroc",
+      "image": "/foodly.png"
+    }
+  ]
+}
