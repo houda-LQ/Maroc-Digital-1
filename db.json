@@ -50,5 +50,51 @@
       "localisation": "Marrakech, Maroc",
       "image": "/foodly.png"
     }
+  ],
+  "events": [
+    {
+      "id": "1",
+      "title": "AI Summit Morocco",
+      "date": "2025-11-10",
+      "location": "Casablanca",
+      "description": "Conférence sur l’intelligence artificielle et ses applications au Maroc.",
+      "participants": [
+        2,
+        "4"
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Startup Weekend Rabat",
+      "date": "2025-12-02",
+      "location": "Rabat",
+      "description": "Un week-end dédié à la création de startups innovantes.",
+      "participants": [
+        "3",
+        "2"
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Green Tech Expo",
+      "date": "2026-01-15",
+      "location": "Marrakech",
+      "description": "Salon international des technologies vertes et durables.",
+      "participants": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Fintech Connect Africa",
+      "date": "2026-02-20",
+      "location": "Casablanca",
+      "description": "Événement phare sur les innovations fintech en Afrique.",
+      "participants": [
+        "3"
+      ]
+    }
   ]
 }
+

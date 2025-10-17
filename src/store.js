@@ -2,7 +2,7 @@ import { configureStore } from "@reduxjs/toolkit";
 import authReducer from "./slices/authSlice";
 import startupsReducer from "./slices/startupsSlice";
 import eventsReducer from "./slices/eventsSlice";
-// import startupOfMonthReducer from "./slices/startupOfMonthSlice";
+import startupOfMonthReducer from "./slices/startupOfMonthSlice";
 
 
 export const store = configureStore({
@@ -10,7 +10,7 @@ export const store = configureStore({
     auth: authReducer,
     startups: startupsReducer,
      events: eventsReducer,
-    // startupOfMonth: startupOfMonthReducer,
+    startupOfMonth: startupOfMonthReducer,
   
  
   },
